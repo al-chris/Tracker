@@ -1,0 +1,5 @@
+opencv-python
+numpy
+mediapipe      # optional – used for enhanced landmark detection
+setuptools 
+face-recognition
